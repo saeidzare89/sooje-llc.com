@@ -1,0 +1,5 @@
+/* Outfit (headings) and Inter (text), served from this site so no visitor data goes to a font
+   service. Both are variable fonts, Latin characters only, under the SIL Open Font License 1.1
+   (fonts/Outfit-OFL.txt, fonts/Inter-OFL.txt). */
+@font-face{font-family:'Outfit';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/Outfit.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/Inter.woff2) format('woff2')}

@@ -21,6 +21,7 @@ Needs only Node.js (no packages to install).
 | Styles and motion | `src/assets/site.css` (home and app pages), `src/assets/pages.css` (privacy, terms, support) |
 | Privacy, terms, support, Yutari's legal pages | `src/pages/` (copied as they are) |
 | App icons, logo | `src/assets/img/` (`dot-*.png` are the round icons under the apps slider) |
+| Fonts | `src/assets/fonts/` and `src/assets/fonts.css`: Outfit and Inter, served from this site |
 
 Adding an app: add it to `src/build/apps.js`, put its icon in `src/assets/img/<id>.png`
 and a round `dot-<id>.png`, then build. The home page, slider, progress line, app page and
@@ -34,3 +35,9 @@ Any static host works. The build has no dependencies, so the host can run it:
 - Output folder: `public`
 
 The public contact address is `support@sooje-llc.com`.
+
+## Fonts
+
+Outfit (headings) and Inter (text) are served from the site itself, so pages make no requests to
+Google or any other font service. Both are under the SIL Open Font License 1.1
+(`src/assets/fonts/Outfit-OFL.txt`, `src/assets/fonts/Inter-OFL.txt`).
