@@ -29,7 +29,8 @@ sitemap pick it up. Never write a fixed number of apps in the text: the list cha
 
 ## Publishing
 
-Any static host works. The build has no dependencies, so the host can run it:
+The site is hosted on GitHub Pages. `.github/workflows/deploy.yml` builds and publishes it
+on every push to `main`; nothing else is needed. To move to another static host, use:
 
 - Build command: `node build.js`
 - Output folder: `public`
