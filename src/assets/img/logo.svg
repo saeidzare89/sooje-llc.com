@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 125 1740 575" fill="#000">
+  <title>sooje</title>
+  <!-- Redrawn stand-in for the Sooje LLC logo. Replace with the original artwork file. -->
+  <defs>
+    <mask id="sooje-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="2000" height="800">
+      <rect width="2000" height="800" fill="#fff"/>
+      <rect x="602" y="300" width="438" height="112" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M312,186C240,190 186,212 186,266C186,334 320,346 320,436C320,502 250,524 166,521" fill="none" stroke="#000" stroke-width="96"/>
+  <g mask="url(#sooje-cut)">
+    <path fill-rule="evenodd" d="M394,355a208,208 0 1,0 416,0a208,208 0 1,0 -416,0Z M499,355a103,103 0 1,0 206,0a103,103 0 1,0 -206,0Z"/>
+    <path fill-rule="evenodd" d="M832,355a208,208 0 1,0 416,0a208,208 0 1,0 -416,0Z M937,355a103,103 0 1,0 206,0a103,103 0 1,0 -206,0Z"/>
+  </g>
+  <rect x="642" y="318" width="353" height="79"/>
+  <path d="M1302,172L1410,157L1410,530C1410,640 1340,682 1250,692L1242,608C1300,598 1316,582 1316,530Z"/>
+  <path d="M1520,364L1808,346C1808,250 1745,182 1665,182C1575,182 1518,266 1518,360C1518,462 1585,528 1682,528C1742,528 1792,500 1832,468" fill="none" stroke="#000" stroke-width="90"/>
+</svg>
