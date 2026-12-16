@@ -15,54 +15,6 @@ const flower = (() => {
 
 module.exports = [
   {
-    id: 'factial', name: 'Factial', fam: 'Everyday app', c: '#17a35e', stage: 'build', status: 'In development', plat: ['Web'], word: 'the news.',
-    tag: 'How reliable is that news report?',
-    short: 'People rate whether a report happened, and happened as reported. Every report earns a Factiality Score.',
-    num: ['1–10', 'Factiality Score on every report'],
-    one: 'A social network for fact-checking: people rate how reliable a piece of reporting is, never the person who wrote it.',
-    h1: 'Rate the reporting, <em>not the reporter.</em>',
-    lede: 'Factial is a social network for fact-checking. Share a news report, and readers, journalists and fact-checkers rate how reliable it is. Every report earns a Factiality Score from 1 to 10.',
-    ctas: [['Visit factial.net', 'https://www.factial.net'], ['Ask about Factial', M + 'Factial']],
-    art: `<div class="mk big"><div class="ttl"><b>News feed</b><div class="tabs"><span class="on">All</span><span>Science</span><span>Climate</span><span>Economy</span></div></div>
-${row('CS', 'Coastal flood maps updated for 2030', 'Science · Climate · 214 ratings', score('8.6', '#17a35e'))}
-${row('EB', 'Central bank holds rates for a third month', 'Economy · 96 ratings', score('7.4', '#7cc242'))}
-${row('HL', 'New study links sleep to memory recall', 'Health · 51 ratings', score('5.8', '#e0a100'))}
-${row('VX', 'Viral clip of flooded subway is from 2019', 'Politics · 133 ratings', score('2.4', '#e5484d'))}</div>`,
-    feats: [
-      { lbl: 'Score', h: 'A score for every report', p: 'Each report, called a Dispatch, gets a Factiality Score from 1 to 10. Fact-checkers count for half of it, journalists for 30% and the public for 20%, and the colour gives the verdict at a glance.',
-        art: `<div class="mk">${ring(.86, '8.6', `<b style="font:600 20px var(--disp);color:#17a35e">Highly reliable</b><div style="display:grid;gap:5px;margin-top:12px;font-size:13px;color:var(--soft)"><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#17a35e;margin-right:8px"></i>8.5 and up · Highly reliable</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#7cc242;margin-right:8px"></i>7 to 8.4 · Reliable</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#e0a100;margin-right:8px"></i>5 to 6.9 · Mixed, needs context</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#f07a3a;margin-right:8px"></i>3 to 4.9 · Questionable</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#e5484d;margin-right:8px"></i>Under 3 · Unreliable</span></div>`)}</div>` },
-      { lbl: 'Rate', h: 'Rate with one slider', p: 'Drag along a track from red to emerald with ten stops. Its labels match the ones on every card, and nothing is saved until you press Submit rating. One rating per person, and you can change it later.',
-        art: `<div class="mk"><div class="ttl"><b>How reliable is this reporting?</b></div><div style="position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#e5484d,#f07a3a,#e0a100,#7cc242,#17a35e);margin:26px 0 14px"><i style="position:absolute;left:72%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#fff;box-shadow:0 4px 12px #0008"></i></div><div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--soft);gap:6px"><span>Unreliable</span><span>Questionable</span><span>Mixed</span><span>Reliable</span><span>Highly reliable</span></div><div style="margin-top:22px;display:flex;gap:8px"><span class="btn">Submit rating</span><span class="btn o">Cancel</span></div></div>` },
-      { lbl: 'Relay', h: 'Share it with a stance', p: 'Relay someone’s Dispatch and say where you stand, with a comment if you like. Comments and stances never change a score; only ratings do.',
-        art: `<div class="mk"><div class="ttl"><b>Relay with a stance</b></div>${row('✓', 'Endorse', 'I believe this reporting is reliable.', '●', 'color:#17a35e')}${row('?', 'Question', 'I have doubts or want others to scrutinize this.', '')}${row('✕', 'Debunk', 'I believe this reporting is false or misleading.', '')}</div>` },
-    ],
-    also: [['Topics', '22 curated tags', 'Filter the feed by Politics, Science, Health, Climate, Economy, Elections, Europe, the Middle East and more.'], ['Search', 'One search box', 'Search report titles and usernames, with results grouped by kind.'], ['Trending', 'What people relay', 'The top five sources and topics by relays over 90 days, and running counts of reports, relays and ratings.'], ['Tiers', 'Verified journalists and fact-checkers', 'Reviewed by hand and shown as a coloured ring around the person’s picture.'], ['Comments', 'Talk without moving the score', 'Comments with up and down votes, sorted by Top or Newest. They never affect a score.'], ['History', 'Your own record', 'Private Rated and Read tabs and an activity chart. You are never compared with anyone else.']],
-    privacy: ['Rated, not tracked', 'An account needs only an email, a username and a password. Your IP address is used only to prevent abuse, never for tracking or advertising, nothing is sold, and your email is never shown publicly.'],
-    band: ['Visit factial.net', 'https://www.factial.net'],
-  },
-  {
-    id: 'sooje', name: 'SooJe', fam: 'Everyday app', c: '#14a3aa', stage: 'test', status: 'Invite-only beta', plat: ['Web', 'Android', 'Windows', 'iPhone', 'Mac'], word: 'studying.',
-    tag: 'Groups that study and train together',
-    short: 'Chat, discussions, files, tasks and live rooms for a study group, club or coaching group, organised so nothing gets lost.',
-    num: ['0', 'ads, analytics or leaderboards'],
-    one: 'The anti-chaos study hub: a group’s chat, files and discussions in one place, organised so nothing gets lost.',
-    h1: 'The anti-chaos <em>study hub.</em>',
-    lede: 'SooJe keeps a study group’s chat, files and discussions in one place, organised so nothing gets lost, with a quiet sign of who is studying right now. For study groups, clubs and coaching groups.',
-    ctas: [['Visit sooje.app', 'https://sooje.app'], ['Ask for an invite', M + 'SooJe%20invite']],
-    art: `<div class="mk big" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:14px"><div><div class="ttl"><b>Biology 201</b></div><div style="display:grid;gap:4px;font-size:13.5px"><span style="padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--c) 20%,var(--card))">Discussions</span><span style="padding:8px 10px;color:var(--soft)">Tags</span><span style="padding:8px 10px;color:var(--soft)">Tasks</span><span style="padding:8px 10px;color:var(--soft)">Due</span></div><div style="margin-top:14px;padding:10px;border-radius:12px;background:var(--card2);font-size:12.5px"><b style="color:#3ddc84">● 3 studying now</b></div></div><div><div class="bub"><small>Mina</small>Who has the notes from Tuesday’s lab?</div><div class="bub"><small>Arash</small>Uploaded them to Files, tagged #lab3</div><div class="bub me">Thanks! Making a task to review them before Friday<small style="margin:4px 0 0;text-align:right">Read by 3 of 5</small></div></div></div>`,
-    feats: [
-      { lbl: 'Chat', h: 'Chat that turns into knowledge', p: 'Real-time group chat and direct messages, with reactions, voice messages, polls, read receipts and pins. Any message can become a discussion or a task, and anything can carry tags.',
-        art: `<div class="mk"><div class="bub"><small>Leila</small>Exam covers chapters 4 to 7</div><div class="bub me">Pinning this 📌</div><div style="margin-top:12px;display:grid;gap:6px;max-width:220px;margin-left:auto;padding:8px;border-radius:14px;background:var(--card2);font-size:13px"><span style="padding:6px 8px">Start a discussion</span><span style="padding:6px 8px;border-radius:8px;background:color-mix(in srgb,var(--c) 22%,var(--card))">Make a task</span><span style="padding:6px 8px">Add tags</span></div></div>` },
-      { lbl: 'Focus', h: 'A timer that floats over everything', p: 'A personal pomodoro with focus, short and long breaks, and Work, Rest and Rounds presets for training groups. It can shrink to a small always-on-top timer and silence the group while you focus.',
-        art: `<div class="mk" style="display:flex;align-items:center;gap:22px;flex-wrap:wrap">${ring(.62, '15:42', `<b style="font:600 18px var(--disp)">Focus</b><p style="font-size:13px;color:var(--soft);margin-top:4px">Session 2 of 4 before the long break</p><div class="chips"><span class="on">Focus 25</span><span>Short 5</span><span>Long 15</span></div><p style="font-size:12.5px;color:var(--soft);margin-top:12px">✓ Silence notifications while focusing</p>`)}</div>` },
-      { lbl: 'Rooms', h: 'Live rooms, and who is in them', p: 'Drop into your group’s voice or video room. The group sees who is studying now and since when, so joining in takes one tap.',
-        art: `<div class="mk"><div class="ttl"><b style="color:#3ddc84">● 3 studying now</b><small>Live room</small></div>${row('MI', 'Mina', 'since 7:10 pm', '')}${row('AR', 'Arash', 'since 7:25 pm', '')}${row('LE', 'Leila', 'since 7:31 pm', '')}<div style="margin-top:14px"><span class="btn">Join call</span></div></div>` },
-    ],
-    also: [['Files', 'A library for the group', 'Files up to 50 MB with a built-in PDF reader, organised by tags.'], ['Tasks', 'What you owe', 'Tasks with due dates, and one view of everything you owe across your groups.'], ['Calendar', 'Your own calendar', 'Private events in month and week views, with repeats, reminders and task due dates alongside.'], ['Journal', 'Journal and habits', 'A private daily page with your mood, the weather, your habits and a monthly summary.'], ['Record', 'Your record, nobody else’s', 'Private tiles for focus, live rooms, tasks and habits, a streak and awards. No leaderboard.'], ['Lock', 'App lock', 'A PIN or password, with Face ID, fingerprint or Windows Hello.']],
-    privacy: ['A group, not an audience', 'SooJe shows no ads, runs no analytics and never sells your data. Your calendar, journal and study record are visible only to you, and calls are not recorded.'],
-    band: ['Ask for an invite', M + 'SooJe%20invite'],
-  },
-  {
     id: 'yutari', name: 'Yutari', fam: 'Everyday app', c: '#1e7fd0', stage: 'test', status: 'In testing', plat: ['iPhone', 'Android', 'Tablets'], word: 'calm.',
     tag: 'Calmer in about two minutes',
     short: 'For the worst five minutes of someone’s day. Open it during a stress spike and settle down, with no reading, no setup and no ads.',
@@ -86,6 +38,28 @@ ${row('VX', 'Viral clip of flooded subway is from 2019', 'Politics · 133 rating
     band: ['Ask to join the beta', M + 'Yutari%20beta'],
   },
   {
+    id: 'banfone', name: 'banfone', fam: 'Everyday app', c: '#e0601a', stage: 'build', status: 'In development', plat: ['iPhone', 'Android'], word: 'your focus.',
+    tag: 'Lock the apps that pull you in',
+    short: 'Lock apps with a switch or a tap on an NFC sticker. Only the sticker unlocks them, so put it somewhere you have to walk to.',
+    num: ['1 sticker', 'is the only way to unlock'],
+    one: 'An app locker for iPhone and Android: lock the apps that pull you in with a switch or an NFC sticker, and unlock them only at the sticker.',
+    h1: 'Lock the apps <em>that pull you in.</em>',
+    lede: 'banfone locks the apps you choose with one switch or a tap on an NFC sticker. Only the sticker unlocks them, so stick it somewhere you have to walk to.',
+    ctas: [['Ask to test it', M + 'banfone%20testing'], ['Privacy', '../privacy.html#banfone']],
+    art: `<div class="mk big"><div class="ttl"><b>banfone</b><small>Work profile</small></div><div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center"><div><b style="display:block;font:600 28px/1.1 var(--disp);letter-spacing:-.03em">Apps locked.</b><p style="margin-top:10px;font-size:14px;color:var(--soft)">Work is locked. To unlock the apps, walk to the sticker and touch it.</p><p class="bf-t" style="margin-top:14px;font:600 13px var(--disp);color:#f07a3a">Locked for 1 h 12 min</p></div><span class="bf-sw" style="position:relative;display:block;width:64px;height:120px;border-radius:32px;background:#e0601a;box-shadow:inset 0 2px 8px #0005"><i style="position:absolute;left:6px;bottom:6px;width:52px;height:52px;border-radius:50%;background:#fafaf8;box-shadow:0 4px 12px #0006"></i></span></div><div style="margin-top:18px"><span class="btn">Unlock with sticker</span></div></div>`,
+    feats: [
+      { lbl: 'Pick', h: 'Choose what pulls you in', p: 'Pick apps, or whole categories like Social or Games, and save them as profiles such as Work, Evening and Weekend. On iPhone a profile can hold websites too.',
+        art: `<div class="mk"><div class="ttl"><b>Lock which apps?</b><small>Pick a profile</small></div>${row('W', 'Work', '6 apps, 1 category', '●', 'color:#e0601a')}${row('E', 'Evening', '2 categories', '')}${row('S', 'Weekend', '4 apps', '')}</div>` },
+      { lbl: 'Lock', h: 'Lock in one move', p: 'Flip the switch, or touch your sticker, then pick a profile. The apps you picked stay covered until you unlock them, and a timer shows how long they have been locked.',
+        art: `<div class="mk" style="display:flex;align-items:center;gap:22px"><span style="position:relative;flex:none;display:block;width:56px;height:104px;border-radius:28px;background:#e0601a;box-shadow:inset 0 2px 8px #0005"><i style="position:absolute;left:5px;bottom:5px;width:46px;height:46px;border-radius:50%;background:#fafaf8"></i></span><div><b style="font:600 20px var(--disp)">Apps locked.</b><p style="font-size:13px;color:var(--soft);margin-top:4px">Orange means locked. A small blue light means unlocked.</p><p style="margin-top:10px;font:600 13px var(--disp);color:#f07a3a">Locked for 0 h 25 min</p></div></div>` },
+      { lbl: 'Unlock', h: 'Unlock only at the sticker', p: 'Locking takes the switch or the sticker; unlocking takes the sticker. Stick it somewhere you have to walk to, and hold the top of your phone against it.',
+        art: `<div class="mk" style="display:flex;align-items:center;gap:22px"><span style="position:relative;flex:none;width:118px;height:76px;border-radius:10px;background:#0b0b0b;box-shadow:0 8px 20px -8px #000;transform:rotate(-8deg)">${[14, 24, 34].map(r => `<i style="position:absolute;left:${70 - r}px;top:${36 - r}px;width:${r * 2}px;height:${r * 2}px;border-radius:50%;border:3px solid transparent;border-right-color:#e0601a"></i>`).join('')}</span><div><b style="font:600 20px var(--disp)">Touch the sticker.</b><p style="font-size:13px;color:var(--soft);margin-top:4px">Any sticker you paired unlocks the apps.</p></div></div>` },
+    ],
+    also: [['Stickers', 'More than one sticker', 'Pair stickers in Settings, name them and remove them. Any paired sticker unlocks.'], ['Profiles', 'A profile for each part of the day', 'Keep as many profiles as you need and edit them while the apps are unlocked.'], ['Cover', 'A locked app stays shut', 'Open a locked app and banfone covers it with “Apps locked.” until you unlock.'], ['Feel', 'Sound and touch', 'A firm thud as the apps lock and two rising taps as they unlock, quiet when your phone is on silent.']],
+    privacy: ['Nothing leaves your phone', 'No account and no server. Your profiles and paired stickers are saved on your phone. On iPhone, Apple never tells banfone which apps you picked, and the Android app has no internet permission at all.'],
+    band: ['Ask to test it', M + 'banfone%20testing'],
+  },
+  {
     id: 'carlog', name: 'CarLog', fam: 'Everyday app', c: '#2a9be8', stage: 'build', status: 'In development', plat: ['Android', 'iPhone'], word: 'your car.',
     tag: 'Your car’s service history, from a photo',
     short: 'Photograph the service receipt. CarLog reads the date, mileage and work done, you confirm it, and it tells you when the next service is due.',
@@ -106,6 +80,28 @@ ${row('VX', 'Viral clip of flooded subway is from 2019', 'Politics · 133 rating
     also: [['Readers', 'Three ways to read', 'Basic reading on the phone, the phone’s own AI, or Cloud AI for testers.'], ['Remind', 'One reminder a day, at most', 'A note at 9 am when something turns due soon or overdue.'], ['Schedule', 'Your own intervals', '“My manual says every 7,500 mi”: set your own, or turn an item off.'], ['Advice', 'The shop’s advice, kept', 'What the shop recommended becomes its own card and a reminder.'], ['History', 'Every record, with its photo', 'Edit or delete any record, and update the miles at any time.'], ['Languages', 'Seven languages', 'English, Spanish, French, Italian, Portuguese, Arabic and Persian, in light and dark.']],
     privacy: ['Your records stay on your phone', 'No account. Records and receipt photos stay in the app’s private storage and are left out of cloud backups. A photo leaves the phone only if you choose Cloud AI, after a consent screen, and the server keeps neither the photo nor the result.'],
     band: ['Ask to test it', M + 'CarLog%20testing'],
+  },
+  {
+    id: 'sooje', name: 'SooJe', fam: 'Everyday app', c: '#14a3aa', stage: 'test', status: 'Invite-only beta', plat: ['Web', 'Android', 'Windows', 'iPhone', 'Mac'], word: 'studying.',
+    tag: 'Groups that study and train together',
+    short: 'Chat, discussions, files, tasks and live rooms for a study group, club or coaching group, organised so nothing gets lost.',
+    num: ['0', 'ads, analytics or leaderboards'],
+    one: 'The anti-chaos study hub: a group’s chat, files and discussions in one place, organised so nothing gets lost.',
+    h1: 'The anti-chaos <em>study hub.</em>',
+    lede: 'SooJe keeps a study group’s chat, files and discussions in one place, organised so nothing gets lost, with a quiet sign of who is studying right now. For study groups, clubs and coaching groups.',
+    ctas: [['Visit sooje.app', 'https://sooje.app'], ['Ask for an invite', M + 'SooJe%20invite']],
+    art: `<div class="mk big" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:14px"><div><div class="ttl"><b>Biology 201</b></div><div style="display:grid;gap:4px;font-size:13.5px"><span style="padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--c) 20%,var(--card))">Discussions</span><span style="padding:8px 10px;color:var(--soft)">Tags</span><span style="padding:8px 10px;color:var(--soft)">Tasks</span><span style="padding:8px 10px;color:var(--soft)">Due</span></div><div style="margin-top:14px;padding:10px;border-radius:12px;background:var(--card2);font-size:12.5px"><b style="color:#3ddc84">● 3 studying now</b></div></div><div><div class="bub"><small>Mina</small>Who has the notes from Tuesday’s lab?</div><div class="bub"><small>Arash</small>Uploaded them to Files, tagged #lab3</div><div class="bub me">Thanks! Making a task to review them before Friday<small style="margin:4px 0 0;text-align:right">Read by 3 of 5</small></div></div></div>`,
+    feats: [
+      { lbl: 'Chat', h: 'Chat that turns into knowledge', p: 'Real-time group chat and direct messages, with reactions, voice messages, polls, read receipts and pins. Any message can become a discussion or a task, and anything can carry tags.',
+        art: `<div class="mk"><div class="bub"><small>Leila</small>Exam covers chapters 4 to 7</div><div class="bub me">Pinning this 📌</div><div style="margin-top:12px;display:grid;gap:6px;max-width:220px;margin-left:auto;padding:8px;border-radius:14px;background:var(--card2);font-size:13px"><span style="padding:6px 8px">Start a discussion</span><span style="padding:6px 8px;border-radius:8px;background:color-mix(in srgb,var(--c) 22%,var(--card))">Make a task</span><span style="padding:6px 8px">Add tags</span></div></div>` },
+      { lbl: 'Focus', h: 'A timer that floats over everything', p: 'A personal pomodoro with focus, short and long breaks, and Work, Rest and Rounds presets for training groups. It can shrink to a small always-on-top timer and silence the group while you focus.',
+        art: `<div class="mk" style="display:flex;align-items:center;gap:22px;flex-wrap:wrap">${ring(.62, '15:42', `<b style="font:600 18px var(--disp)">Focus</b><p style="font-size:13px;color:var(--soft);margin-top:4px">Session 2 of 4 before the long break</p><div class="chips"><span class="on">Focus 25</span><span>Short 5</span><span>Long 15</span></div><p style="font-size:12.5px;color:var(--soft);margin-top:12px">✓ Silence notifications while focusing</p>`)}</div>` },
+      { lbl: 'Rooms', h: 'Live rooms, and who is in them', p: 'Drop into your group’s voice or video room. The group sees who is studying now and since when, so joining in takes one tap.',
+        art: `<div class="mk"><div class="ttl"><b style="color:#3ddc84">● 3 studying now</b><small>Live room</small></div>${row('MI', 'Mina', 'since 7:10 pm', '')}${row('AR', 'Arash', 'since 7:25 pm', '')}${row('LE', 'Leila', 'since 7:31 pm', '')}<div style="margin-top:14px"><span class="btn">Join call</span></div></div>` },
+    ],
+    also: [['Files', 'A library for the group', 'Files up to 50 MB with a built-in PDF reader, organised by tags.'], ['Tasks', 'What you owe', 'Tasks with due dates, and one view of everything you owe across your groups.'], ['Calendar', 'Your own calendar', 'Private events in month and week views, with repeats, reminders and task due dates alongside.'], ['Journal', 'Journal and habits', 'A private daily page with your mood, the weather, your habits and a monthly summary.'], ['Record', 'Your record, nobody else’s', 'Private tiles for focus, live rooms, tasks and habits, a streak and awards. No leaderboard.'], ['Lock', 'App lock', 'A PIN or password, with Face ID, fingerprint or Windows Hello.']],
+    privacy: ['A group, not an audience', 'SooJe shows no ads, runs no analytics and never sells your data. Your calendar, journal and study record are visible only to you, and calls are not recorded.'],
+    band: ['Ask for an invite', M + 'SooJe%20invite'],
   },
   {
     id: 'gaugecaster', name: 'GaugeCaster', fam: 'Maker tool', c: '#f2a065', stage: 'test', status: 'Pre-release testing', plat: ['Windows', 'Android', 'Linux', 'iPhone and Mac later'], word: 'your podcast.',
@@ -173,6 +169,32 @@ ${row('VX', 'Viral clip of flooded subway is from 2019', 'Politics · 133 rating
     also: [['Zoom', 'Close-ups', '1440 × 1440 close-ups; pick several and download them as one .zip.'], ['Label', 'Neck label', 'A neck label inside the back of the collar, in an automatic or chosen colour.'], ['Knockout', 'Remove a background', 'Remove a solid background from designs without transparency.'], ['Cords', 'Hoodie drawstrings', 'Drawstrings are drawn over the print, with a shadow.'], ['Layouts', 'Saved layouts', 'Save and load a layout file with the design inside it.'], ['Pixels', 'Pixel-art safe', 'Enlargements stay crisp, and designs are never regenerated by AI.']],
     privacy: ['No server, no account', 'LTP Studio runs on your own machine, even fully offline. Nothing is kept in the browser; settings live only in the layout files you choose to save.'],
     band: ['Ask about LTP Studio', M + 'LTP%20Studio'],
+  },
+  {
+    id: 'factial', name: 'Factial', fam: 'Everyday app', c: '#17a35e', stage: 'build', status: 'In development', plat: ['Web'], word: 'the news.',
+    tag: 'How reliable is that news report?',
+    short: 'People rate whether a report happened, and happened as reported. Every report earns a Factiality Score.',
+    num: ['1–10', 'Factiality Score on every report'],
+    one: 'A social network for fact-checking: people rate how reliable a piece of reporting is, never the person who wrote it.',
+    h1: 'Rate the reporting, <em>not the reporter.</em>',
+    lede: 'Factial is a social network for fact-checking. Share a news report, and readers, journalists and fact-checkers rate how reliable it is. Every report earns a Factiality Score from 1 to 10.',
+    ctas: [['Visit factial.net', 'https://www.factial.net'], ['Ask about Factial', M + 'Factial']],
+    art: `<div class="mk big"><div class="ttl"><b>News feed</b><div class="tabs"><span class="on">All</span><span>Science</span><span>Climate</span><span>Economy</span></div></div>
+${row('CS', 'Coastal flood maps updated for 2030', 'Science · Climate · 214 ratings', score('8.6', '#17a35e'))}
+${row('EB', 'Central bank holds rates for a third month', 'Economy · 96 ratings', score('7.4', '#7cc242'))}
+${row('HL', 'New study links sleep to memory recall', 'Health · 51 ratings', score('5.8', '#e0a100'))}
+${row('VX', 'Viral clip of flooded subway is from 2019', 'Politics · 133 ratings', score('2.4', '#e5484d'))}</div>`,
+    feats: [
+      { lbl: 'Score', h: 'A score for every report', p: 'Each report, called a Dispatch, gets a Factiality Score from 1 to 10. Fact-checkers count for half of it, journalists for 30% and the public for 20%, and the colour gives the verdict at a glance.',
+        art: `<div class="mk">${ring(.86, '8.6', `<b style="font:600 20px var(--disp);color:#17a35e">Highly reliable</b><div style="display:grid;gap:5px;margin-top:12px;font-size:13px;color:var(--soft)"><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#17a35e;margin-right:8px"></i>8.5 and up · Highly reliable</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#7cc242;margin-right:8px"></i>7 to 8.4 · Reliable</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#e0a100;margin-right:8px"></i>5 to 6.9 · Mixed, needs context</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#f07a3a;margin-right:8px"></i>3 to 4.9 · Questionable</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#e5484d;margin-right:8px"></i>Under 3 · Unreliable</span></div>`)}</div>` },
+      { lbl: 'Rate', h: 'Rate with one slider', p: 'Drag along a track from red to emerald with ten stops. Its labels match the ones on every card, and nothing is saved until you press Submit rating. One rating per person, and you can change it later.',
+        art: `<div class="mk"><div class="ttl"><b>How reliable is this reporting?</b></div><div style="position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#e5484d,#f07a3a,#e0a100,#7cc242,#17a35e);margin:26px 0 14px"><i style="position:absolute;left:72%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#fff;box-shadow:0 4px 12px #0008"></i></div><div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--soft);gap:6px"><span>Unreliable</span><span>Questionable</span><span>Mixed</span><span>Reliable</span><span>Highly reliable</span></div><div style="margin-top:22px;display:flex;gap:8px"><span class="btn">Submit rating</span><span class="btn o">Cancel</span></div></div>` },
+      { lbl: 'Relay', h: 'Share it with a stance', p: 'Relay someone’s Dispatch and say where you stand, with a comment if you like. Comments and stances never change a score; only ratings do.',
+        art: `<div class="mk"><div class="ttl"><b>Relay with a stance</b></div>${row('✓', 'Endorse', 'I believe this reporting is reliable.', '●', 'color:#17a35e')}${row('?', 'Question', 'I have doubts or want others to scrutinize this.', '')}${row('✕', 'Debunk', 'I believe this reporting is false or misleading.', '')}</div>` },
+    ],
+    also: [['Topics', '22 curated tags', 'Filter the feed by Politics, Science, Health, Climate, Economy, Elections, Europe, the Middle East and more.'], ['Search', 'One search box', 'Search report titles and usernames, with results grouped by kind.'], ['Trending', 'What people relay', 'The top five sources and topics by relays over 90 days, and running counts of reports, relays and ratings.'], ['Tiers', 'Verified journalists and fact-checkers', 'Reviewed by hand and shown as a coloured ring around the person’s picture.'], ['Comments', 'Talk without moving the score', 'Comments with up and down votes, sorted by Top or Newest. They never affect a score.'], ['History', 'Your own record', 'Private Rated and Read tabs and an activity chart. You are never compared with anyone else.']],
+    privacy: ['Rated, not tracked', 'An account needs only an email, a username and a password. Your IP address is used only to prevent abuse, never for tracking or advertising, nothing is sold, and your email is never shown publicly.'],
+    band: ['Visit factial.net', 'https://www.factial.net'],
   },
 ];
 

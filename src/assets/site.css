@@ -469,7 +469,10 @@ img{display:block;max-width:100%;height:auto}
  :is(.sl-slide.on,.ahero) .live-gaugecaster .end.rec{animation:rec 1.6s ease-in-out infinite}
  :is(.sl-slide.on,.ahero) .live-gaugecaster .bar.lv i{transform-origin:left;animation:mk-level 1.4s ease-in-out infinite alternate}
  :is(.sl-slide.on,.ahero) .live-p2art .px i[style]{animation:lv-px 9s var(--ease) infinite;animation-delay:calc(var(--k)*26ms)}
- :is(.sl-slide.on,.ahero) .live-ltp .grid6 span{animation:lv-pick 6s ease-in-out infinite}
+ :is(.sl-slide.on,.ahero) .live-banfone .bf-sw{animation:lv-bfsw 7s ease-in-out infinite}
+:is(.sl-slide.on,.ahero) .live-banfone .bf-sw i{animation:lv-bfknob 7s cubic-bezier(.5,1.6,.5,1) infinite}
+:is(.sl-slide.on,.ahero) .live-banfone .bf-t{animation:lv-blink 2.4s ease-in-out infinite}
+:is(.sl-slide.on,.ahero) .live-ltp .grid6 span{animation:lv-pick 6s ease-in-out infinite}
  :is(.sl-slide.on,.ahero) .live-ltp .grid6 span:nth-child(2){animation-delay:1s}
  :is(.sl-slide.on,.ahero) .live-ltp .grid6 span:nth-child(3){animation-delay:2s}
  :is(.sl-slide.on,.ahero) .live-ltp .grid6 span:nth-child(4){animation-delay:3s}
@@ -489,6 +492,8 @@ img{display:block;max-width:100%;height:auto}
 @keyframes lv-save{0%,52%,68%,100%{transform:none;box-shadow:none}58%{transform:scale(1.08);box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 25%,transparent)}}
 @keyframes lv-talk{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 0%,transparent)}25%{box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 35%,transparent)}50%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 0%,transparent)}}
 @keyframes lv-px{0%{opacity:0;transform:scale(.3)}5%,78%{opacity:1;transform:none}86%,100%{opacity:0;transform:scale(.5)}}
+@keyframes lv-bfsw{0%,55%,100%{background:#e0601a}62%,92%{background:#3a3a3d}}
+@keyframes lv-bfknob{0%,55%,100%{transform:none}62%,92%{transform:translateY(-56px)}}
 @keyframes lv-pick{0%,22%,100%{transform:none;box-shadow:none}8%,15%{transform:scale(1.05);box-shadow:0 0 0 2px #e7e4ff,0 8px 18px -8px #3b3570}}
 @keyframes rec{50%{opacity:.35}}
 @keyframes mk-level{from{transform:scaleX(1)}to{transform:scaleX(.86)}}

@@ -91,7 +91,7 @@ ${header('', nav)}
   <section class="h-hero wrap">
     ${HEROLOGO}
     <h1 class="h-fade" style="--t:1.9s">Focused <span class="aw" data-cs="${apps.map(a => a.c).join(' ')}">apps</span>, <span class="tone">each made for one job.</span></h1>
-    <p class="h-fade" style="--t:2.1s">Sooje LLC is an independent studio building focused apps for study, calm, cars, news, podcasts and making things.</p>
+    <p class="h-fade" style="--t:2.1s">Sooje LLC is an independent studio building focused apps for calm, screen time, cars, study, podcasts, making things and news.</p>
     <div class="h-fade h-ctas" style="--t:2.3s"><a class="btn" href="#apps">Meet the apps</a><a class="btn ghost" href="#contact">Write to us</a></div>
   </section>
 

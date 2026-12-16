@@ -51,6 +51,7 @@
           <tr><td class="app"><span class="dot" style="--c:#1db36b"></span>Factial</td><td>Yes</td><td>Our servers (Supabase)</td><td>Your account, profile and everything you post</td></tr>
           <tr><td class="app"><span class="dot" style="--c:#1a9aa0"></span>SooJe</td><td>Yes</td><td>Our servers (Supabase)</td><td>Your account and what you write and share in groups</td></tr>
           <tr><td class="app"><span class="dot" style="--c:#0bd3e6"></span>Yutari</td><td>No</td><td>Your phone</td><td>A rounded location or a postal code, for the weather</td></tr>
+          <tr><td class="app"><span class="dot" style="--c:#e0601a"></span>banfone</td><td>No</td><td>Your phone</td><td>Nothing</td></tr>
           <tr><td class="app"><span class="dot" style="--c:#3aa8f0"></span>CarLog</td><td>No</td><td>Your phone</td><td>Nothing, unless you turn on the cloud reader</td></tr>
           <tr><td class="app"><span class="dot" style="--c:#0a8fb0"></span>P2Art</td><td>No</td><td>Your device</td><td>Nothing</td></tr>
           <tr><td class="app"><span class="dot" style="--c:#e60000"></span>LTP Studio</td><td>No</td><td>Your computer</td><td>Nothing</td></tr>
@@ -107,6 +108,18 @@
       </dl>
     </section>
 
+    <section class="appsec" id="banfone">
+      <h2><img src="img/banfone.png" alt="" width="40" height="40">banfone keeps everything on your phone</h2>
+      <p>banfone locks the apps you choose until you touch an NFC sticker. It needs no account and has no server, so there is nothing to send anywhere.</p>
+      <dl class="facts">
+        <div><dt>What it stores</dt><dd>Your profiles (their names and the apps, categories and, on iPhone, websites they lock), your paired stickers' names and chip IDs, and whether the apps are locked and since when. All of it is saved in banfone's own storage on your phone.</dd></div>
+        <div><dt>On iPhone</dt><dd>banfone locks apps through Apple's Screen Time. Apple shows you the app picker and gives banfone only sealed tokens, so banfone never learns which apps or websites you picked or how you use them.</dd></div>
+        <div><dt>On Android</dt><dd>banfone uses an Accessibility service to cover a locked app when it opens. The service is told only which app came to the front; it cannot read what is on the screen. The Android app has no internet permission at all.</dd></div>
+        <div><dt>Stickers</dt><dd>When you touch a sticker, banfone reads only its chip ID, to recognise it. It writes nothing to the sticker.</dd></div>
+        <div><dt>Deleting it</dt><dd>Removing a profile or sticker deletes it. Uninstalling banfone deletes everything it saved.</dd></div>
+      </dl>
+    </section>
+
     <section class="appsec" id="carlog">
       <h2><img src="img/carlog.png" alt="" width="40" height="40">CarLog keeps your records and receipts on your phone</h2>
       <p>A receipt can carry your name, address, the car's VIN and part of a card number, so CarLog is built to keep it on your phone. It needs no account and works without a connection.</p>
@@ -132,7 +145,7 @@
     </section>
 
     <h2 id="website">This website sets no cookies and runs no analytics</h2>
-    <p>This website is plain pages. It uses no cookies, no analytics and no tracking scripts. The company hosting it may keep standard server logs (IP address, browser and time) for a short period, for security. The site loads its fonts from Google Fonts, which receives your IP address when the fonts are fetched.</p>
+    <p>This website is plain pages. It uses no cookies, no analytics and no tracking scripts. The company hosting it may keep standard server logs (IP address, browser and time) for a short period, for security. Its fonts are served from this website itself, so no font service sees your visit.</p>
 
     <h2 id="share">We share data only to run the apps, or when the law requires it</h2>
     <ul>
