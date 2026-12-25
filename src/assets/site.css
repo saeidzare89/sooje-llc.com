@@ -513,3 +513,5 @@ img{display:block;max-width:100%;height:auto}
  .sl-dots button,.sl-dots button.on{padding:3px}
  .nav a{padding:9px 7px}
 }
+/* banFone: the object in the switch and in the camera circle */
+.bf-obj{border-radius:50%;background:#cdbcae url(img/banfone-object.jpg) center/cover}
