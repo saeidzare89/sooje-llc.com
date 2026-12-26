@@ -38,7 +38,7 @@ module.exports = [
     band: ['Ask to join the beta', M + 'Yutari%20beta'],
   },
   {
-    id: 'banfone', name: 'banFone', fam: 'Everyday app', c: '#e0601a', stage: 'build', status: 'In development', plat: ['iPhone', 'Android'], word: 'your focus.',
+    id: 'banfone', name: 'banFone', fam: 'Everyday app', c: '#e0601a', stage: 'test', status: 'In testing', plat: ['iPhone', 'Android'], word: 'your focus.',
     tag: 'Lock the apps that pull you in',
     short: 'Flip a switch to lock the apps that pull you in. To unlock them, go to your object: something you chose and keep somewhere you have to walk to.',
     num: ['1 switch', 'to lock, and your object to unlock'],
